@@ -14,7 +14,7 @@ The key words MUST, MUST NOT, REQUIRED, SHALL, SHALL NOT, SHOULD, SHOULD NO
 
 ## Illustrative example
 
-```json
+```js
 {
 	"title": "European electricity grid",
 	"author": "Jack Nicholson",
