@@ -1,6 +1,4 @@
-Version: alpha0.2
-Author: Jordi Campos
-Date: 13.01.2022
+Version: alpha0.2 | Author: Jordi Campos | Date: 13.01.2022
 
 ***
 
