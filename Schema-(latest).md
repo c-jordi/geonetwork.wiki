@@ -2,6 +2,8 @@ Version: alpha0.2
 Author: Jordi Campos
 Date: 13.01.2022
 
+***
+
 # Introduction
 
 The geonetwork `JSON` data contains all the necessary information to render a geographical network on an interactive map. The geonetwork data file has been designed to serve as the informational building block of the interactive map and thus stores information about the network data and the way in which it must be rendered. 
